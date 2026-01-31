@@ -1,0 +1,22 @@
+{%extends "base.html" %}
+
+{% block content %}
+<h2>Tasks</h2>
+
+{%if tasks%}
+    <ul>
+        {%for task in tasks%}
+            <li>
+                {{task.title}}(Priority:{{task.priority}})
+                {%if task.description%}
+                -{{task.description}}
+            </li>
+            {%endfor%}
+    </ul>
+{%endif%}
+
+{%else%}
+    <p>No new task</p>
+{%end if%}
+<a href="/create_task/">Add New Task</a>
+{%endblock%}

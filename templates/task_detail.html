@@ -1,0 +1,21 @@
+{%extends "base.html" %}
+
+
+{%block title%} Task Detail {%endblock%}
+
+{%block content%}
+
+<h2>{{task.title}}</h2>
+<p>Priority:{{task.priority}}</p>
+
+{%if task.description%}
+    <p>Description: {{task.description}} </p>
+{%endif%}
+
+<a href="/tasks/">Task List</a>
+
+
+
+
+
+
